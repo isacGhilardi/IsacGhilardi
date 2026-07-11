@@ -6,7 +6,7 @@
 
 ###
 
-<p align="left">-😁I'm Italian, and also studying in Brazil<br>-💻I'm a ADS student from Brazil! <br>-💁🏽‍♀️I'm looking for an internship in my area<br>-🚩You can check my projects too see what i can do</p>
+<p align="left">-😁I'm Italian, and also studying in Brazil<br>-💻I'm a CS student from Brazil! <br>-💁🏽‍♀️I'm looking for an internship in my area<br>-🚩You can check my projects too see what i can do</p>
 
 ###
 
