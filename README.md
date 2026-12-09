@@ -1,70 +1,76 @@
-<h1 align="left">Hey, You're on my profile!👋</h1>
+<p align="center">
+  <img src="assets/pixel-studio.png" width="100%" alt="Quarto em pixel art com um terminal, uma janela aberta para a noite em Caxias e um gato dormindo.">
+</p>
 
-###
+<h1 align="center">Isac Ghilardi</h1>
 
-<h2 align="left">👤About me</h2>
+<p align="center">
+  <strong>Desenvolvimento de software · APIs e automação · Caxias, MA</strong>
+</p>
 
-###
+<p align="center">
+  <a href="https://isacghilardi.github.io/">Portfólio</a> ·
+  <a href="https://www.linkedin.com/in/isac-ghilardi-858285266/">LinkedIn</a> ·
+  <a href="mailto:isacghilardi@gmail.com">E-mail</a>
+</p>
 
-<p align="left">-😁I'm Italian, and also studying in Brazil<br>-💻I'm a CS student in Brazil! <br>-💁🏽‍♀️I'm looking for an internship in my area<br>-🚩You can check my projects too see what i can do</p>
+## › Sobre mim
 
-###
+<a href="https://github.com/isacGhilardi"><img src="https://avatars.githubusercontent.com/u/219682565?v=4" width="88" height="88" align="right" alt="Foto de perfil de Isac Ghilardi"></a>
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="40" alt="intellij logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/composer/composer-original.svg" height="40" alt="composer logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" height="40" alt="visualstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-</div>
+Estudo **Análise e Desenvolvimento de Sistemas na UniFacema** e **Ciência da Computação no IFMA**. Na Fábrica de Software da UniFacema, participei de projetos de desenvolvimento em equipe. Tenho trabalhado com sistemas web, integração de APIs e aplicativos em C#.
 
-###
+**Busco estágio em desenvolvimento de software e tenho disponibilidade para mudança.**
 
-<div align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=IsacGhilardi&radius=16&theme=react&area=true&order=5" height="300" alt="activity-graph graph"  />
-</div>
+`TypeScript` · `Node.js` · `PHP` · `Laravel` · `C#` · `.NET MAUI` · `PostgreSQL` · `SQLite`
 
-### My Portfolio
+## › Projetos em destaque
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/isacGhilardi/fluxo-de-projeto-com-ia">Fluxo de Projeto com IA</a></strong>
+      <p>Kit aberto com modelos, scripts e skills para conduzir projetos com agentes de IA, da elicitação de requisitos à entrega.</p>
+      <code>JavaScript</code> <code>Node.js</code> · <a href="https://isacghilardi.github.io/fluxo-de-projeto-com-ia/">Diagramas</a>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/isacGhilardi/Social-Anxiety">Calme</a></strong>
+      <p>App de apoio à ansiedade social com check-in emocional, histórico e respiração guiada. Desenvolvido em equipe, com armazenamento local.</p>
+      <code>C#</code> <code>.NET MAUI</code> <code>SQLite</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <strong>Ótica Paris</strong>
+      <p>Sistema de atendimento via WhatsApp que automatiza o agendamento de consultas e encaminha conversas para a equipe de atendimento.</p>
+      <code>TypeScript</code> <code>Node.js</code> <code>PostgreSQL</code>
+    </td>
+    <td valign="top">
+      <strong><a href="https://github.com/isacGhilardi/ASSOCIA-O-DE-ARTES-OS-DE-CAXIAS">Associação de Artesãos de Caxias</a></strong>
+      <p>Colaborei no desenvolvimento da plataforma web que divulga o trabalho dos artesãos de Caxias.</p>
+      <code>PHP</code> <code>Laravel</code> <code>Vite</code>
+    </td>
+  </tr>
+</table>
 
-* **[FRAMEWORK: USERS LOGIN](https://github.com/isacGhilardi/Framework-cadastro-de-usuarios.git)**
-* **[SITE:ASSOCIAÇÃO DE ARTISTAS DE CAXIAS](https://github.com/isacGhilardi/ASSOCIA-O-DE-ARTES-OS-DE-CAXIAS.git)**
-* **[CRUD IN C#](https://github.com/isacGhilardi/Sistema_Cadastro.git)**
-* **[POKEMON MEMORY CARD GAME](https://github.com/isacGhilardi/Pokemon-Memory-Card-Game.git)**
----
-###
+**Em andamento · Instituto Salmus**  
+Estou levantando os requisitos para adaptar o sistema de atendimento da Ótica Paris às rotinas da escola e manter o uso do WhatsApp Business pela equipe.
 
-<div align="left">
-  <a href="ww.linkedin.com/in/isac-ghilardi-858285266" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
+## › Atividade no GitHub
+
+<p align="center">
+  <a href="https://github.com/isacGhilardi#js-contribution-activity">
+    <img src="https://streak-stats.demolab.com/?user=isacGhilardi&amp;theme=github-dark-blue&amp;hide_border=true&amp;locale=pt_BR" width="530" alt="Total de contribuições e sequências de atividade de Isac no GitHub">
   </a>
-  <a href="https://youtube.com/@ghilardiyt?si=lZnmb7p7HH7g7nn4" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/youtube/default.svg" width="52" height="40" alt="youtube logo"  />
-  </a>
-  <a href="mailto:isacghilardi@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
-  </a>
-  <a href="https://www.instagram.com/isacghilardi_?igsh=dmgweW9uY3RsdnBi" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
-  </a>
-</div>
+</p>
 
-###
+<p align="center">
+  <a href="https://github.com/isacGhilardi#js-contribution-activity">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=isacGhilardi&amp;days=31&amp;hide_title=true&amp;bg_color=161b22&amp;color=c9d1d9&amp;line=56d364&amp;point=89e99b&amp;area=true&amp;area_color=238636&amp;hide_border=true&amp;radius=12" width="100%" alt="Gráfico de contribuições de Isac no GitHub nos últimos 31 dias">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/isacGhilardi#js-contribution-activity">Ver contribuições no GitHub</a> ·
+  <a href="https://github.com/isacGhilardi?tab=repositories">Ver todos os repositórios</a>
+</p>
